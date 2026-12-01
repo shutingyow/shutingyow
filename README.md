@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Shuting
 
-<!--
-**shutingyow/shutingyow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI products in banking, and side products for problems I run into myself.
 
-Here are some ideas to get you started:
+**At work:** agentic AI for wholesale banking, from discovery and prototypes to adoption,
+including human review, access controls and evaluation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I've built**
+- **[It Takes a Village](https://github.com/shutingyow/it-takes-a-village)**: shared caregiver log for families and helpers (iOS beta)
+- **[Helper Hub](https://github.com/shutingyow/helper-comparison)**: hiring CRM with an automated daily scraper (10+ live users)
+- **[CashLens](https://github.com/shutingyow/cashlens)**: cash-flow forecasting for SMEs
+- **[PULSE](https://github.com/shutingyow/PULSE)**: AI executive assistant on Telegram, built on OpenAI tool calling
+- **[Credit risk](https://github.com/shutingyow/german_credit_risk)** and **[churn](https://github.com/shutingyow/payments-churn-prediction)** models: ML framed as business cases
+
+**Tools:** Python, SQL, TypeScript, React, Next.js, Convex, OpenAI API, LangGraph, XGBoost
+
+[LinkedIn](https://www.linkedin.com/in/shuting-yow)
